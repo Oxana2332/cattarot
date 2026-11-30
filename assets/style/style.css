@@ -10,6 +10,7 @@
   color: blanchedalmond;
   font-size: 1.5em;
   text-align: center;
+  text-wrap: balance;
 }
 
 .advice__gif {
